@@ -1,0 +1,8 @@
+EVD001|CASE20261110142043|Photo|2026-11-05|An empty display table where the prototype was kept.
+EVD002|CASE20261110142043|Statement|2026-11-05|A student reported seeing the prototype shortly before it disappeared.
+EVD003|CASE20261110142838|Document|2026-11-06|Office entry log showing the recorded entry times.
+EVD004|CASE20261110142838|Statement|2026-11-06|A security guard reported hearing an unusual sound near the office.
+EVD005|CASE20261110143121|Photo|2026-11-07|An empty drawer where the sealed paper was stored.
+EVD006|CASE20261110143121|Statement|2026-11-07|An office assistant reported seeing an unknown visitor near the office.
+EVD007|CASE20261127182106|Document|2026-11-09|A copy of the suspicious email showing its subject, sender address, and unusual message content.
+EVD008|CASE20261127182106|Statement|2026-11-09|A student reported receiving an email that appeared to be an official university announcement but requested account information.

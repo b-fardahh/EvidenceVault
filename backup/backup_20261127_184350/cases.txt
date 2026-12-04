@@ -1,0 +1,4 @@
+CASE20261110142043|The Missing Prototype|2026-11-05|BUBT Exhibition Hall|A working robotics prototype disappeared shortly before the university project exhibition began.
+CASE20261110142838|The Midnight Office Murder|2026-11-06|University Administration Building|A university staff member was found dead inside an office after working late. Investigators suspect foul play, but the circumstances remain unclear.
+CASE20261110143121|The Vanishing Exam Paper|2026-11-07|University Examination Office|A sealed examination paper disappeared from the department office one day before the scheduled examination.
+CASE20261127182106|The Suspicious Email Incident|2026-11-09|BUBT Computer Laboratory|Several university students received suspicious emails claiming to be official university notices. The emails contained unusual links and requested students to provide personal account information. The source of the emails is being investigated.
